@@ -11,4 +11,7 @@ exclude = [
   # natlex.ilo.org returned a Cloudflare 403 to automated checks on 23 November
   # 2026. Exception approved by the maintainer the same day.
   "^https://natlex\\.ilo\\.org/$",
+  # eplex.ilo.org returned the same Cloudflare 403 to automated checks on 30
+  # November 2026. Exception approved by the maintainer on 3 December 2026.
+  "^https://eplex\\.ilo\\.org/$",
 ]

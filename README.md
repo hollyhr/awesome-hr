@@ -47,7 +47,7 @@
 - [Acas flexible working guidance](https://www.acas.org.uk/flexible-working) - Practical advice on handling requests well, beyond the legal minimum.
 - [Managing staff redundancies](https://www.acas.org.uk/manage-staff-redundancies) - Planning, consultation, selection and support, step by step.
 - [Reasonable adjustments at work](https://www.acas.org.uk/reasonable-adjustments) - How to discuss, agree and review adjustments with disabled staff.
-- [Access to Work guide for employers](https://www.gov.uk/government/publications/access-to-work-guide-for-employers) - What the Access to Work grant can pay for when a disabled employee needs support beyond the reasonable adjustments an employer must make.
+- [Access to Work guide for employers](https://www.gov.uk/government/publications/access-to-work-guide-for-employers) - What the Access to Work grant can pay for in Great Britain when a disabled employee needs support beyond the reasonable adjustments an employer must make.
 - [Fit note: guidance for employers and line managers](https://www.gov.uk/government/publications/fit-note-guidance-for-employers-and-line-managers) - What each part of a fit note means and how to act on its advice to support an employee's return to work.
 - [Acas: Employment Rights Act 2025](https://www.acas.org.uk/employment-rights-act-2025) - What has already changed under the Act, what is still to come and when, with links to relevant Acas advice.
 - [Employment statutory code of practice](https://www.equalityhumanrights.com/equality/equality-act-2010/codes-practice/employment-statutory-code-practice) - The Equality and Human Rights Commission's guide to applying equality law at work.
@@ -70,7 +70,7 @@
 ## International employment law and practice
 
 - [NATLEX](https://natlex.ilo.org/) - The International Labour Organization's database of national labour, social security and related human rights laws, with full texts or abstracts for checking the rules in another country.
-- [EPLex](https://eplex.ilo.org/) - The International Labour Organization's comparison of rules on dismissal, fixed-term contracts, probation and severance pay in more than 120 countries, for checking what applies before hiring or letting someone go abroad.
+- [EPLex](https://eplex.ilo.org/) - The International Labour Organization's comparison of rules on dismissal, fixed-term contracts, probation and severance pay in more than 120 countries, a starting point before checking the current law for staff abroad.
 
 ## Accessibility and security
 

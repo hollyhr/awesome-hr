@@ -35,6 +35,7 @@
 - [Holiday entitlement](https://www.gov.uk/holiday-entitlement-rights) - Statutory leave rules, with a link to the official calculator.
 - [Maternity pay and leave](https://www.gov.uk/maternity-pay-leave) - Statutory eligibility, notice, leave and pay.
 - [Paternity pay and leave](https://www.gov.uk/paternity-pay-leave) - Statutory eligibility, notice, leave and pay.
+- [Statutory Adoption Pay and Leave: employer guide](https://www.gov.uk/employers-adoption-pay-leave) - Eligibility, notice, proof of adoption, record keeping and how employers can reclaim statutory pay when an employee adopts or has a child through surrogacy.
 - [Shared Parental Leave and Pay](https://www.gov.uk/shared-parental-leave-and-pay) - Eligibility and booking rules for parents sharing leave.
 - [Statutory Neonatal Care Pay and Leave: employer guide](https://www.gov.uk/employers-neonatal-care-pay-leave) - Eligibility, notice, pay rates and how employers can reclaim statutory pay.
 - [Carer's Leave](https://www.gov.uk/carers-leave) - Unpaid leave for employees with a dependant who needs long-term care.
@@ -91,6 +92,7 @@
 - [SCIM core schema (RFC 7643)](https://datatracker.ietf.org/doc/html/rfc7643) - The standard schema for users and groups, used to provision accounts from HR systems.
 - [SCIM protocol (RFC 7644)](https://datatracker.ietf.org/doc/html/rfc7644) - The HTTP protocol for creating, updating and removing those accounts.
 - [HR Open Standards](https://www.hropenstandards.org/) - Shared data specifications for recruiting, employment and talent systems.
+- [Schema.org JobPosting](https://schema.org/JobPosting) - The structured-data vocabulary for job adverts, which lets search engines read a vacancy's title, pay, location and closing date from a careers page.
 - [1EdTech Open Badges](https://www.1edtech.org/standards/open-badges) - A verifiable standard for portable achievements and credentials.
 - [1EdTech Comprehensive Learner Record](https://www.1edtech.org/standards/clr) - A shareable record of skills, competencies and achievements.
 - [Open Skills Network](https://www.openskillsnetwork.org/) - A coalition working on open, machine-readable skills data.

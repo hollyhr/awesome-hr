@@ -75,6 +75,7 @@
 - [NATLEX](https://natlex.ilo.org/) - The International Labour Organization's database of national labour, social security and related human rights laws, with full texts or abstracts for checking the rules in another country.
 - [EPLex](https://eplex.ilo.org/) - The International Labour Organization's comparison of rules on dismissal, fixed-term contracts, probation and severance pay in more than 120 countries, a starting point before checking the current law for staff abroad.
 - [WHO guidelines on mental health at work](https://www.who.int/publications/i/item/9789240053052) - The World Health Organization's 2022 evidence-based recommendations on organisational changes, manager and worker training, support for individuals and returning to work.
+- [Final pay deadline calculator](https://github.com/gjsdly1-star/final-pay-deadline-calculator) - Open-source (MIT) working of the final-pay rules of the 50 US states and DC: from a last day and the reason the employment ended it returns the date the last paycheck was due, the accrued vacation that state makes an employer pay, the waiting-time penalty running from that date, and the federal clocks (COBRA, 401(k), Form 941, W-2) that start on the same day. Python command line and a single offline HTML page. United States only; the rulebook cites each state's statute, but check the current text before relying on it.
 
 ## Accessibility and security
 

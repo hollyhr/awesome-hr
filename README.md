@@ -38,6 +38,7 @@
 - [Statutory Adoption Pay and Leave: employer guide](https://www.gov.uk/employers-adoption-pay-leave) - Eligibility, notice, proof of adoption, record keeping and how employers can reclaim statutory pay when an employee adopts or has a child through surrogacy.
 - [Shared Parental Leave and Pay](https://www.gov.uk/shared-parental-leave-and-pay) - Eligibility and booking rules for parents sharing leave.
 - [Statutory Neonatal Care Pay and Leave: employer guide](https://www.gov.uk/employers-neonatal-care-pay-leave) - Eligibility, notice, pay rates and how employers can reclaim statutory pay.
+- [Statutory Parental Bereavement Pay and Leave: employer guide](https://www.gov.uk/employers-parental-bereavement-pay-leave) - Eligibility, notice, record keeping and how employers can reclaim statutory pay after the death of a child under 18 or a stillbirth, including the different rules in Northern Ireland.
 - [Carer's Leave](https://www.gov.uk/carers-leave) - Unpaid leave for employees with a dependant who needs long-term care.
 - [Flexible working](https://www.gov.uk/flexible-working) - The legal rules for making and deciding a flexible working request.
 - [Calculate your employee's statutory redundancy pay](https://www.gov.uk/calculate-employee-redundancy-pay) - The official calculator for the minimum redundancy pay due to an employee with at least two years' service, based on age, weekly pay and years worked.
@@ -73,6 +74,7 @@
 
 - [NATLEX](https://natlex.ilo.org/) - The International Labour Organization's database of national labour, social security and related human rights laws, with full texts or abstracts for checking the rules in another country.
 - [EPLex](https://eplex.ilo.org/) - The International Labour Organization's comparison of rules on dismissal, fixed-term contracts, probation and severance pay in more than 120 countries, a starting point before checking the current law for staff abroad.
+- [WHO guidelines on mental health at work](https://www.who.int/publications/i/item/9789240053052) - The World Health Organization's 2022 evidence-based recommendations on organisational changes, manager and worker training, support for individuals and returning to work.
 
 ## Accessibility and security
 

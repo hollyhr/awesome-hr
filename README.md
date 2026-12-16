@@ -90,6 +90,7 @@
 - [IceHrm](https://github.com/gamonoid/icehrm) - PHP-based HR software for employee records, leave, attendance and overtime (GPL-3.0). Payroll, recruitment and expenses need a paid edition.
 - [Odoo](https://github.com/odoo/odoo) - Business application suite with HR modules. Licences differ between the Community and Enterprise editions.
 - [OrangeHRM](https://github.com/orangehrm/orangehrm) - Community HR management system (GPL-3.0).
+- [Structured Interview Rubrics & Question Bank](https://github.com/infyva-ai/interview-rubrics) - Interview questions, 1 to 5 anchored scoring rubrics and red and green flags for 35 roles, in Markdown, JSON and CSV (MIT).
 
 ## HR data standards
 

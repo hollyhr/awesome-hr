@@ -14,4 +14,7 @@ exclude = [
   # eplex.ilo.org returned the same Cloudflare 403 to automated checks on 30
   # November 2026. Exception approved by the maintainer on 3 December 2026.
   "^https://eplex\\.ilo\\.org/$",
+  # ilostat.ilo.org returned the same Cloudflare 403 to automated checks on 17
+  # December 2026. Exception approved by the maintainer the same day.
+  "^https://ilostat\\.ilo\\.org/methods/concepts-and-definitions/classification-occupation/$",
 ]

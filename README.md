@@ -22,7 +22,7 @@
 - [Employment status and rights checklist](https://www.gov.uk/government/publications/employment-status-and-employment-rights/employment-status-and-rights-checklist-for-employers-and-other-engagers) - Helps employers tell employees, workers and self-employed people apart.
 - [Check employment status for tax](https://www.gov.uk/guidance/check-employment-status-for-tax) - HMRC's status tool and guidance for individual workers and engagements.
 - [Preventing discrimination when employing people](https://www.gov.uk/employer-preventing-discrimination) - Protected characteristics and fair recruitment responsibilities.
-- [Gender pay gap service](https://gender-pay-gap.service.gov.uk/) - Where employers with 250 or more employees report their gender pay gap each year and can submit an action plan, with guidance on the calculations and other employers' published figures to search, compare or download.
+- [Gender pay gap service](https://gender-pay-gap.service.gov.uk/) - Annual gender pay gap reporting for employers in Great Britain with 250 or more employees, with guidance on the calculations, a place to submit an action plan and other employers' published figures to search, compare or download.
 - [Check a job applicant's right to work](https://www.gov.uk/check-job-applicant-right-to-work) - The official online and document-check routes.
 - [Right to work checks: an employer's guide](https://www.gov.uk/government/publications/right-to-work-checks-employers-guide) - The Home Office's detailed guidance on initial and follow-up checks, TUPE transfers and acceptable documents.
 - [Sponsorship: guidance for employers and educators](https://www.gov.uk/government/collections/sponsorship-information-for-employers-and-educators) - UK Visas and Immigration's guidance on applying for a sponsor licence, sponsoring workers or students and meeting sponsor duties.
@@ -103,7 +103,7 @@
 - [Open Skills Network](https://www.openskillsnetwork.org/) - A coalition working on open, machine-readable skills data.
 - [Rich Skill Descriptors](https://www.openskillsnetwork.org/rsd) - A portable format that gives each skill a definition, context and links to related skills.
 - [ESCO](https://esco.ec.europa.eu/en) - The EU's multilingual classification of occupations and skills, free to download or query through its API.
-- [ISCO-08](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/) - The International Labour Organization's four-level classification of occupations, whose 436 unit groups ESCO and many national schemes map to, for coding job titles consistently across countries.
+- [ISCO-08](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/) - The International Labour Organization's four-level classification of occupations (436 unit groups), which ESCO and many national schemes map to, for coding job titles consistently across countries.
 
 ## Contributing
 

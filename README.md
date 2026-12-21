@@ -70,7 +70,7 @@
 
 - [Employing an apprentice](https://www.gov.uk/guidance/how-to-take-on-an-apprentice) - Contracts, training and employer duties, with funding rules for England.
 - [National Careers Service skills assessment](https://nationalcareers.service.gov.uk/skills-assessment) - A free starting point for reflecting on skills and suitable work.
-- [Skills England apprenticeship search](https://skillsengland.education.gov.uk/apprenticeships/) - The official list of apprenticeships in England, with the level, typical duration, maximum funding and assessment plan for each, to help employers find one that fits a role.
+- [Skills England apprenticeship search](https://skillsengland.education.gov.uk/apprenticeships/) - The official list of apprenticeships in England, showing levels, typical durations, maximum funding and assessment plans, to help employers find one that fits a role.
 
 ## International employment law and practice
 

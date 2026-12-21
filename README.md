@@ -70,6 +70,7 @@
 
 - [Employing an apprentice](https://www.gov.uk/guidance/how-to-take-on-an-apprentice) - Contracts, training and employer duties, with funding rules for England.
 - [National Careers Service skills assessment](https://nationalcareers.service.gov.uk/skills-assessment) - A free starting point for reflecting on skills and suitable work.
+- [Skills England apprenticeship search](https://skillsengland.education.gov.uk/apprenticeships/) - The official list of apprenticeships in England, showing levels, typical durations, maximum funding and assessment plans, to help employers find one that fits a role.
 
 ## International employment law and practice
 
@@ -86,6 +87,7 @@
 ## Open-source HR software
 
 - [Dolibarr](https://github.com/Dolibarr/dolibarr) - Business software with modules for employee contracts, leave requests, expense claims, salary records and recruitment (GPL-3.0).
+- [Ever Gauzy](https://github.com/ever-co/gauzy) - Business management platform with modules for employee records, time tracking, time off, applicant tracking and performance goals (AGPL-3.0).
 - [Frappe HR](https://github.com/frappe/hrms) - HR and payroll software built on the Frappe framework (GPL-3.0).
 - [Horilla HR](https://github.com/horilla/horilla-hr) - Django-based HR software (LGPL-2.1).
 - [IceHrm](https://github.com/gamonoid/icehrm) - PHP-based HR software for employee records, leave, attendance and overtime (GPL-3.0). Payroll, recruitment and expenses need a paid edition.

@@ -77,6 +77,7 @@
 - [NATLEX](https://natlex.ilo.org/) - The International Labour Organization's database of national labour, social security and related human rights laws, with full texts or abstracts for checking the rules in another country.
 - [EPLex](https://eplex.ilo.org/) - The International Labour Organization's comparison of rules on dismissal, fixed-term contracts, probation and severance pay in more than 120 countries, a starting point before checking the current law for staff abroad.
 - [WHO guidelines on mental health at work](https://www.who.int/publications/i/item/9789240053052) - The World Health Organization's 2022 evidence-based recommendations on organisational changes, manager and worker training, support for individuals and returning to work.
+- [EU Pay Transparency Directive](https://eur-lex.europa.eu/eli/dir/2023/970/oj) - The 2023 directive on equal pay for women and men, setting minimum rules that member states put into national law on pay details for job applicants, workers' access to pay information and pay gap reporting (EU).
 
 ## Accessibility and security
 
@@ -100,6 +101,7 @@
 - [SCIM protocol (RFC 7644)](https://datatracker.ietf.org/doc/html/rfc7644) - The HTTP protocol for creating, updating and removing those accounts.
 - [HR Open Standards](https://www.hropenstandards.org/) - Shared data specifications for recruiting, employment and talent systems.
 - [Schema.org JobPosting](https://schema.org/JobPosting) - The structured-data vocabulary for job adverts, which lets search engines read a vacancy's title, pay, location and closing date from a careers page.
+- [HMRC Real Time Information support for software developers](https://www.gov.uk/government/collections/real-time-information-online-internet-submissions-support-for-software-developers) - Technical specifications for each tax year, data item guides and a local test tool for building payroll software that sends PAYE reports to HMRC in the UK.
 - [1EdTech Open Badges](https://www.1edtech.org/standards/open-badges) - A verifiable standard for portable achievements and credentials.
 - [1EdTech Comprehensive Learner Record](https://www.1edtech.org/standards/clr) - A shareable record of skills, competencies and achievements.
 - [Open Skills Network](https://www.openskillsnetwork.org/) - A coalition working on open, machine-readable skills data.

@@ -92,6 +92,7 @@
 - [Frappe HR](https://github.com/frappe/hrms) - HR and payroll software built on the Frappe framework (GPL-3.0).
 - [Horilla HR](https://github.com/horilla/horilla-hr) - Django-based HR software (LGPL-2.1).
 - [IceHrm](https://github.com/gamonoid/icehrm) - PHP-based HR software for employee records, leave, attendance and overtime (GPL-3.0). Payroll, recruitment and expenses need a paid edition.
+- [Kimai](https://github.com/kimai/kimai) - Web-based time-tracking software with staff timesheets, clock-in and clock-out, time reports and a JSON API (AGPL-3.0). Leave and sickness records need a paid plugin.
 - [Odoo](https://github.com/odoo/odoo) - Business application suite with HR modules. Licences differ between the Community and Enterprise editions.
 - [OrangeHRM](https://github.com/orangehrm/orangehrm) - Community HR management system (GPL-3.0).
 
@@ -108,6 +109,7 @@
 - [Rich Skill Descriptors](https://www.openskillsnetwork.org/rsd) - A portable format that gives each skill a definition, context and links to related skills.
 - [ESCO](https://esco.ec.europa.eu/en) - The EU's multilingual classification of occupations and skills, free to download or query through its API.
 - [ISCO-08](https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/) - The International Labour Organization's four-level classification of occupations (436 unit groups), which ESCO and many national schemes map to, for coding job titles consistently across countries.
+- [ONS Standard Occupational Classification (SOC 2020)](https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2020) - The UK's current classification of jobs by skill level and content (412 unit groups), with a job title index for finding the four-digit occupation codes used in Skilled Worker visa sponsorship.
 
 ## Contributing
 

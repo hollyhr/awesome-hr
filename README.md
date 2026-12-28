@@ -92,7 +92,7 @@
 - [Frappe HR](https://github.com/frappe/hrms) - HR and payroll software built on the Frappe framework (GPL-3.0).
 - [Horilla HR](https://github.com/horilla/horilla-hr) - Django-based HR software (LGPL-2.1).
 - [IceHrm](https://github.com/gamonoid/icehrm) - PHP-based HR software for employee records, leave, attendance and overtime (GPL-3.0). Payroll, recruitment and expenses need a paid edition.
-- [Kimai](https://github.com/kimai/kimai) - Web-based time-tracking software with staff timesheets, clock-in and clock-out, working-time reports and a JSON API (AGPL-3.0). Leave and sickness records need a paid plugin.
+- [Kimai](https://github.com/kimai/kimai) - Web-based time-tracking software with staff timesheets, clock-in and clock-out, time reports and a JSON API (AGPL-3.0). Leave and sickness records need a paid plugin.
 - [Odoo](https://github.com/odoo/odoo) - Business application suite with HR modules. Licences differ between the Community and Enterprise editions.
 - [OrangeHRM](https://github.com/orangehrm/orangehrm) - Community HR management system (GPL-3.0).
 
